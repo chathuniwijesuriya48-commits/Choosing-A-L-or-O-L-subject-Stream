@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Analysis | NextStep</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="glass-card animate-in">
+            <h2>O/L & A/L Planner</h2>
+            <p style="margin-bottom: 2rem; margin-left: 0; text-align: left;">
+                Enter your O/L results (optional) and select your target A/L stream to choose your subjects.
+            </p>
+
+            <form id="careerForm">
+
+                <!-- 1. O/L Results (Optional/Context) -->
+                <div class="form-group">
+                    <h3 style="margin-bottom: 1rem; color: var(--text);">1. Your O/L Profile</h3>
+                    <div class="ol-grid">
+                        <div>
+                            <label>Mathematics</label>
+                            <select name="ol_maths">
+                                <option value="" disabled selected>Grade</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="S">S</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Science</label>
+                            <select name="ol_science">
+                                <option value="" disabled selected>Grade</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="S">S</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>English</label>
+                            <select name="ol_english">
+                                <option value="" disabled selected>Grade</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="S">S</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Sinhala/Tamil</label>
+                            <select name="ol_lang">
+                                <option value="" disabled selected>Grade</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="S">S</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>History</label>
+                            <select name="ol_history">
+                                <option value="" disabled selected>Grade</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="S">S</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Religion</label>
+                            <select name="ol_religion">
+                                <option value="" disabled selected>Grade</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="S">S</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Stream Selection -->
+                <div class="form-group">
+                    <label for="stream">2. Select Target A/L Stream</label>
+                    <select name="stream" id="stream" required>
+                        <option value="" disabled selected>Select Stream...</option>
+                        <option value="maths">Physical Science (Maths)</option>
+                        <option value="bio">Biological Science (Bio)</option>
+                        <option value="commerce">Commerce</option>
+                        <option value="arts">Arts</option>
+                        <option value="tech">Technology</option>
+                    </select>
+                </div>
+
+                <!-- 3. Subjects Selection -->
+                <div id="subjects-container" class="hidden">
+                    <h3 style="margin-bottom: 1rem; color: var(--text);">3. Choose 3 Subjects</h3>
+
+                    <div class="form-group subject-row">
+                        <label>Subject 1</label>
+                        <select name="subject1" id="subject1" class="subject-select" required>
+                            <option value="" disabled selected>Select Subject...</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group subject-row">
+                        <label>Subject 2</label>
+                        <select name="subject2" id="subject2" class="subject-select" required>
+                            <option value="" disabled selected>Select Subject...</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group subject-row">
+                        <label>Subject 3</label>
+                        <select name="subject3" id="subject3" class="subject-select" required>
+                            <option value="" disabled selected>Select Subject...</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Confirm Selection</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
